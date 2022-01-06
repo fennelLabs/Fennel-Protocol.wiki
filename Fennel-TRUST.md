@@ -1,0 +1,1 @@
+Web of Trust and signature features on Fennel Protocol are handled through the `trust` pallet.
