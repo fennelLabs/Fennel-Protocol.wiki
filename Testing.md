@@ -1,5 +1,3 @@
-# Testing Fennel Protocol
-
 ## Automated Testing
 
 On top of continuous integration provided by GitHub Actions, we also provide quick setup scripts and a Docker environment which will run the full set of tests.
