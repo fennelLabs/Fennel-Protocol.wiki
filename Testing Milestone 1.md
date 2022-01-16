@@ -24,6 +24,8 @@ $ ./scripts/build-run.sh
 
 Extrinsics are available by navigating to [Polkadot.js](https://polkadot.js.org/apps/#/explorer?rpc=ws://localhost:9944) and entering the `Developer > Extrinsics` menu.
 
+The following represent the features outlined as the deliverables outlined for Milestone 1:
+
 ### Identity Creation
 Given all required input, the Identity Creation extrinsic will create a Storage entry adding a new Identity ID number to the account's list of active identities.
 
