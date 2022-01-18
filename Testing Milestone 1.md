@@ -22,7 +22,7 @@ Query the IdentityList storage object by account ID to retrieve all active ident
 ### Trust Issuance
 Given two account IDs, this extrinsic will create a new trust path between the caller's account ID and the address provided as input.
 
-Query the TrustIssuance storage object with two account IDs to determine whether a path exists from one to the next. In the event that the first account trusts the second, an integer will be returned. Otherwise, `<none>` will.
+Query the TrustIssuance storage object with two account IDs to determine whether a path exists from one to the next. In the event that the first account trusts the second, storage will return an integer. Otherwise, it will return `<none>`.
 
 ### Trust Request
 ### Trust Revocation
