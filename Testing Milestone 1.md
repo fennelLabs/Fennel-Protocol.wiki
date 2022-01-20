@@ -20,9 +20,20 @@ Query the IdentityList storage object by account ID to retrieve all active ident
 ### Identity Signature
 
 ### Trust Issuance
-Given two account IDs, this extrinsic will create a new trust path between the caller's account ID and the address provided as input.
+Given an account ID, this extrinsic will create a new trust path between the caller's account ID and the address provided as input.
 
 Query the TrustIssuance storage object with two account IDs to determine whether a path exists from one to the next. In the event that the first account trusts the second, storage will return an integer. Otherwise, it will return `<none>`.
 
+This grant of trust may be rescinded through the trust *removal* extrinsic called with the same account ID.
+
 ### Trust Request
+Given an account ID, calling this extrinsic will notify the receiver that the have been asked to execute a trust issuance to the caller. Applications should then present the receiver with the option to issue a Trust Issuance or Trust Revocation. Querying the TrustRequestList storage item will return `<none>` if the request has not been placed, and an integer if the request has been placed.
+
+The `cancel_trust_request` extrinsic will reverse requests placed through this extrinsic.
+
 ### Trust Revocation
+Use this to explicitly declare non-trust for an identity represented by the Account ID passed to the extrinsic.
+
+Query the TrustRevocation storage object with two account IDs to determine whether a path exists from one to the next. In the event that the first account trusts the second, storage will return an integer. Otherwise, it will return `<none>`.
+
+This revocation may be rescinded through the `remove_revoked_trust` extrinsic, similarly to cancelation of Trust Issuances and Trust Requests.
