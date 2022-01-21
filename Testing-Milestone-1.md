@@ -25,6 +25,10 @@ The arguments are the AccountID, the Identity index to be mutated, a string for 
 The `IdentityTraitList` storage can be queried with an Identity index and a trait key to retrieve the trait value.
 
 ### Identity Revocation
+An identity can be revoked by calling the `revoke_identity` extrinsic with the following arguments: AccountID, identity index. This will alter the `IdentityList` by removing the given identity index from the list, and it will alter `RevokedIdentityNumber` incrementing it by one.
+
+The `RevokedIdentityNumber` can be queried to see how many identities have been revoked.
+
 ### Identity Signature
 
 ### Trust Issuance
