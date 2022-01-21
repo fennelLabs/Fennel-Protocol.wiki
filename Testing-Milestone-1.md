@@ -20,7 +20,7 @@ Identities can be "mutated" by associating "traits" with them. These "traits" ar
 
 Also in view for this function is the ability to add a hash which points to a content hosted on IPFS.
 
-The arguments are the AccountID, the Identity index to be mutated, a string for the trait key, and a string for the trait value. This extrinsic will alter the `IdentityTraitList` storage. It will also emit `IdentityUpdated` which will contain the AccountID and the identity index which was updated.
+The arguments for the `add_or_update_identity_trait` extrinsic are the AccountID which owns the identity to be mutated, the Identity index to be mutated, a string for the trait key, and a string for the trait value. This extrinsic will alter the `IdentityTraitList` storage. It will also emit `IdentityUpdated` which will contain the AccountID and the identity index which was updated.
 
 The `IdentityTraitList` storage can be queried with an Identity index and a trait key to retrieve the trait value.
 
