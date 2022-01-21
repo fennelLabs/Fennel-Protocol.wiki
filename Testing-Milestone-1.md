@@ -16,6 +16,10 @@ Given all required input, the Identity Creation extrinsic will create a Storage 
 Query the IdentityList storage object by account ID to retrieve all active identities for an account.
 
 ### Identity Mutation
+Anyone can "mutate" their identities by associating "traits" with them. These "traits" are nothing more than a key/value pair of strings. For instance, if I wanted to add a "name" trait to an identity I own, I'd pass in the identity id I want to mutate, the key "name" and the value "Husky".
+
+Also in view for this function is the ability to add a hash which points to a content hosted on IPFS.
+
 ### Identity Revocation
 ### Identity Signature
 
