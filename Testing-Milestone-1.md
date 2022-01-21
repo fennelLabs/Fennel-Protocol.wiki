@@ -20,7 +20,7 @@ Anyone can "mutate" their identities by associating "traits" with them. These "t
 
 Also in view for this function is the ability to add a hash which points to a content hosted on IPFS.
 
-The `IdentityTraitList` storage can be queried with an Identity index and a trait key to retrieve a the trait value.
+The `IdentityTraitList` storage can be queried with an Identity index and a trait key to retrieve the trait value.
 
 ### Identity Revocation
 ### Identity Signature
