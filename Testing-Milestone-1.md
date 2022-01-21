@@ -22,7 +22,7 @@ Also in view for this function is the ability to add a hash which points to a co
 
 The arguments for the `add_or_update_identity_trait` extrinsic are the AccountID which owns the identity to be mutated, the identity index to be mutated, a string for the trait key, and a string for the trait value. This extrinsic will alter the `IdentityTraitList` storage. It will also emit `IdentityUpdated` which will contain the AccountID and the identity index which was updated.
 
-The arguments for the `remove_identity_trait` extrinsic are the AccountID which owns the identity to be altered, the identity index to be altered, and the trait key string which is the trait to be removed.
+The arguments for the `remove_identity_trait` extrinsic are the AccountID which owns the identity to be altered, the identity index to be altered, and the trait key string which is the trait to be removed. This will alter the `IdentityTraitList` storage by removing the identity index and trait key pair from the StorageDoubleMap.
 
 The `IdentityTraitList` storage can be queried with an Identity index and a trait key to retrieve the trait value.
 
