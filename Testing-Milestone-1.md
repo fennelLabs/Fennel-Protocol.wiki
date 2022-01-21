@@ -32,6 +32,9 @@ An identity can be revoked by calling the `revoke_identity` extrinsic with the f
 The `RevokedIdentityNumber` can be queried to see how many identities have been revoked.
 
 ### Identity Signature
+A signal can be issued by calling the `sign_for_identity` extrinsic and passing in the following arguments: AccountID, identity index, and a string which is the signal content. This method will generate a unique identifier for the signal by using the current `SignalCount` value and placing that, along with the given identity index and the signal string content into `FennelSignal`. This method will also increment the `SignalCount` by one to be used for the next signal.
+
+`SignalCount` can be queried to get both a count of all signals issued and to see the next available signal id. `FennelSignal` can be queried by passing in an identity index and a signal index to get the content of the signal.
 
 ### Trust Issuance
 Given an account ID, this extrinsic will create a new trust path between the caller's account ID and the address provided as input.
