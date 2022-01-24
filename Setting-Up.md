@@ -31,9 +31,9 @@ First, update the OS and install a necessary library.
 
 After the previous command, you may get the following screens on certain Ubuntu versions. Press "Enter" on your keyboard and proceed through both screens.
 
-![Install Choice](docs/images/install-node-1.png)
+![Install Choice](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-1.png)
 
-![Install Choice](docs/images/install-node-2.png)
+![Install Choice](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-2.png)
 
 Then, to avoid errors, you will need to reboot.
 
@@ -53,11 +53,11 @@ At this point, your system has some necessary libraries installed and your insta
 
 If you get the following screen, choose option 1.
 
-![Install Choice](docs/images/install-node-3.png)
+![Install Choice](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-3.png)
 
 After Rust completes its installation, you will likely get this screen:
 
-![Refresh Instructions Screen](docs/images/install-node-4.png)
+![Refresh Instructions Screen](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-4.png)
 
 Follow the instructions and refresh environment.
 
@@ -89,7 +89,7 @@ Then finally, compile and launch the node.
 
 You will know your work is done when the following screen appears.
 
-![Node Log Screen](docs/images/install-node-5.png)
+![Node Log Screen](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-5.png)
 
 ## Resource Utilization
 
@@ -97,11 +97,11 @@ You will know your work is done when the following screen appears.
 
 Below are some screen captures to show resource utilizaiton for the lowest cost instance we tested (1 CPU / 2 GM RAM / 55 GB SSD). 
 
-![Resource Utilization Screen 1](docs/images/install-node-6.png)
+![Resource Utilization Screen 1](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-6.png)
 
-![Resource Utilization Screen 2](docs/images/install-node-7.png)
+![Resource Utilization Screen 2](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-7.png)
 
-![Resource Utilization Screen 3](docs/images/install-node-8.png)
+![Resource Utilization Screen 3](https://raw.githubusercontent.com/fennelLabs/Fennel-Protocol/a4f62066d6ff017297845189329490ab772b923f//docs/images/install-node-8.png)
 
 # Interacting with the Chain
 Once the node is running locally, you can connect to it from your browser with the **Polkadot-JS Apps** [front-end](https://polkadot.js.org/apps/#/explorer?rpc=ws://localhost:9944). This will open an interface exposing features for account management, staking, governance, and most importantly extrinsics calls. These are implementations of Fennel Protocol's core functionality, and might be considered similar to smart contract functions or API endpoints.
