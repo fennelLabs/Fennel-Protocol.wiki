@@ -11,4 +11,4 @@ Extrinsics are available by navigating to [Polkadot.js](https://polkadot.js.org/
 The following represent the features outlined as the deliverables outlined for Milestone 2:
 
 ### Key Announcement
-Given all required input, the Key Announcement extrinsic will insert a Storage entry announcing the existence of a Key to the Issued Key's list of keys.
+Given key and location, the Key Announcement extrinsic will insert a Storage entry announcing the existence of a Key to the Issued Key's list of keys.
