@@ -12,3 +12,15 @@ The following represent the features outlined as the deliverables outlined for M
 
 ### Key Announcement
 Given key and location, the Key Announcement extrinsic will insert a Storage entry announcing the existence of a Key to the Issued Key's list of keys.
+
+### Diffie-Hellman
+lorem ipsum.
+
+### Key Generation Support
+lorem ipsum.
+
+#### AES
+lorem ipsum.
+
+#### RSA
+lorem ipsum.
