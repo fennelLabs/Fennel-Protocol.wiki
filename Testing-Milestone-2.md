@@ -17,10 +17,16 @@ Given key and location, the Key Announcement extrinsic will insert a Storage ent
 lorem ipsum.
 
 ### AES
-lorem ipsum.
+Fennel is providing support for AES encryption and the generation of AES keys. A light wrapper around openssl implementation of AES is used for both key generation and encryption/decryption. 
 
 ### RSA
 lorem ipsum.
 
 ## Diffie-Hellman
+lorem ipsum.
+
+## Server
+lorem ipsum.
+
+## CLI
 lorem ipsum.
