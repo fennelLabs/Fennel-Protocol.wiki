@@ -13,8 +13,7 @@ The following represent the features outlined as the deliverables outlined for M
 ## Key Announcement
 Given key and location, the Key Announcement extrinsic will insert a Storage entry announcing the existence of a Key to the Issued Key's list of keys.
 
-## Key Generation Support
-lorem ipsum.
+## Encrypted Communication Channel Negotiation
 
 ### AES
 Fennel is providing support for AES encryption and the generation of AES keys. A light wrapper around openssl implementation of AES is used for both key generation and encryption/decryption. 
@@ -23,10 +22,4 @@ Fennel is providing support for AES encryption and the generation of AES keys. A
 lorem ipsum.
 
 ## Diffie-Hellman
-lorem ipsum.
-
-## Server
-lorem ipsum.
-
-## CLI
 lorem ipsum.
