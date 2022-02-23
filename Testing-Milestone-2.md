@@ -21,5 +21,5 @@ Fennel is providing support for AES encryption and the generation of AES keys. A
 ### RSA
 lorem ipsum.
 
-## Diffie-Hellman
+### Diffie-Hellman
 lorem ipsum.
