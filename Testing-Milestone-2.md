@@ -11,7 +11,7 @@ Extrinsics are available by navigating to [Polkadot.js](https://polkadot.js.org/
 The following represent the features outlined as the deliverables outlined for Milestone 2:
 
 ## Keypair Creation
-Given key and location, the Key Announcement extrinsic will insert a Storage entry announcing the existence of a Key to the Issued Key's list of keys.
+Fennel supports the generation of AES and RSA keys. In part, these tools are used for some specific uses cases within Fennel. Primarily, however, the support for these key types exist to supply a native key management system that benefits Fennel users directly and the ecosystem as a whole.
 
 ### AES
 Fennel provides support in our integration libraries for AES encryption and the generation of AES keys [(source)][1]. A light wrapper around the OpenSSL implementation of AES is used for both key generation and encryption/decryption. An AES key will be generated based on the shared secret for each communication channel established and be used for encrypting the messages exchanged within it.
@@ -24,7 +24,18 @@ Fennel provides support in our integration libraries for AES encryption and the 
 - `aes_decrypt` decrypts the given cipher text using the given AES Key and the appended random IV that was generated for it, returning the original plain text
 
 ### RSA
-Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys. A light wrapper around the RSA 
+Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys.
+
+- `hash`
+- `generate_keypair`
+- `encrypt`
+- `decrypt`
+- `sign`
+- `verify`
+- `import_keypair_from_file`
+- `export_keypair_to_file`
+- `import_public_key_from_binary`
+- `export_public_key_to_binary`
 
 ## Public Key Transmission
 Having the capability to map public keys to accounts is critical to creating a secure, predictable, and reliable web-of-trust. By storing the public keys on-chain in connection with user accounts, blockchain level security is achieved for the connection between the public key and the account that claims it. It also ensures that when an account retires a public key, it occurs on-chain so that others are made aware it is no longer active.
