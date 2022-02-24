@@ -31,7 +31,7 @@ Having the capability to map public keys to Fennel identities is critical to off
 
 You can announce a new RSA public key to the network by calling the `issue_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/f5f1a87d1564543484f27b4819a7a196fe91994f/pallets/keystore/src/lib.rs#L46) with a key fingerprint and a link to a public key storage location.
 
-Any existing RSA public key on-chain can also be revoked by calling the `revoke_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/main/pallets/keystore/src/lib.rs#L61).
+Any existing RSA public key on-chain can also be revoked by calling the `revoke_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/main/pallets/keystore/src/lib.rs#L61) by supplying the fingerprint.
 
 ## Public Key Retrieval
 Public Key Retrieval is implemented as a storage handler around a StorageDoubleMap, mapping accounts to key fingerprints to storage locations. You can find an example of a Rust function to call against this storage endpoint in [fennel-lib](https://github.com/fennelLabs/fennel-lib/blob/580eb02431774bde4814f0df508b1a6428b7b920/src/fennel/mod.rs#L153).
