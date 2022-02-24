@@ -33,6 +33,8 @@ You can announce a new RSA public key to the network by calling the `issue_key` 
 
 Any existing RSA public key on-chain can also be revoked by calling the `revoke_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/main/pallets/keystore/src/lib.rs#L61) by supplying the fingerprint.
 
+A Diffie-Hellman encryption key can be announced through the `issue_encryption_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/milestone2-submission/pallets/keystore/src/lib.rs#L95) by simply providing the public key data.
+
 ## Public Key Retrieval
 Public Key Retrieval is implemented as a storage handler around a StorageDoubleMap, mapping accounts to key fingerprints to storage locations. You can find an example of a Rust function to call against this storage endpoint in [fennel-lib][2].
 
