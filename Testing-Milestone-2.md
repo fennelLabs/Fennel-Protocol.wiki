@@ -24,7 +24,7 @@ Fennel provides support in our integration libraries for AES encryption and the 
 - `aes_decrypt` decrypts the given cipher text using the given AES Key and the appended random IV that was generated for it, returning the original plain text
 
 ### RSA
-Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys.
+Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys [(source)][4].
 
 - `hash`
 - `generate_keypair`
@@ -65,3 +65,4 @@ Fennel utilizes the Diffie-Hellman (DH) algorithm for establishing secure commun
 [1]: https://github.com/fennelLabs/fennel-lib/blob/master/src/aes_tools/mod.rs (fennel-lib/aes)
 [2]: https://github.com/fennelLabs/fennel-lib/blob/580eb02431774bde4814f0df508b1a6428b7b920/src/fennel/mod.rs#L153 (fennel-lib/fennel)
 [3]: https://github.com/fennelLabs/fennel-lib/blob/master/src/dh_tools/mod.rs (fennel-lib/dh)
+[4]: https://github.com/fennelLabs/fennel-lib/blob/580eb02431774bde4814f0df508b1a6428b7b920/src/rsa_tools/mod.rs (fennel-lib/rsa)
