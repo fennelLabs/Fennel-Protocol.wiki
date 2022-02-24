@@ -36,7 +36,9 @@ Any existing RSA public key on-chain can also be revoked by calling the `revoke_
 A Diffie-Hellman encryption key can be announced through the `issue_encryption_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/milestone2-submission/pallets/keystore/src/lib.rs#L95) by simply providing the public key data.
 
 ## Public Key Retrieval
-Public Key Retrieval is implemented as a storage handler around a StorageDoubleMap, mapping accounts to key fingerprints to storage locations. You can find an example of a Rust function to call against this storage endpoint in [fennel-lib][2].
+Public Key Retrieval is implemented as a storage handler around a StorageDoubleMap, mapping accounts to key fingerprints to storage locations. By virtue of storing public keys on-chain, the keys can be retrieved from the public chain by querying it.
+
+In our integration library, `subxt` (an API for querying storage objects on a substrate blockchain) is utilized to query all the public keys available on the Fennel chain. You can find an example of a Rust function to call against this storage endpoint in [fennel-lib][2].
 
 ## Encrypted Communication Channel Negotiation
 The changes in this milestone include both a library used to integrate key management and encryption negotiation features into Rust-based applications through a new [fennel-lib](https://github.com/fennelLabs/fennel-lib) implementation, and a [Fennel Protocol pallet](https://github.com/fennelLabs/Fennel-Protocol/tree/main/pallets/keystore) used to announce both Diffie-Hellman public keys and RSA public keys to the network. In the next milestone, we'll complete a client/server pair targeting easy deployment with this library integrated.
