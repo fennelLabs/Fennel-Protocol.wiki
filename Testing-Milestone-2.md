@@ -27,7 +27,7 @@ Fennel provides support in our integration libraries for AES encryption and the 
 Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys. A light wrapper around the RSA 
 
 ## Public Key Transmission
-Having the capability to map public keys to accounts is critical to offering cryptographically secure avenues for Fennel protocol users to request and establish communication channels between each other. By storing the public keys on-chain in connection with user accounts, blockchain level security is achieved for the connection between the public key and the account that claims it. It also ensures that when an account retires a public key, it occurs on-chain so that others are made aware it is no longer active.
+Having the capability to map public keys to accounts is critical to creating a secure, predictable, and reliable web-of-trust. By storing the public keys on-chain in connection with user accounts, blockchain level security is achieved for the connection between the public key and the account that claims it. It also ensures that when an account retires a public key, it occurs on-chain so that others are made aware it is no longer active.
 
 You can announce a new RSA public key to the network by calling the `issue_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/f5f1a87d1564543484f27b4819a7a196fe91994f/pallets/keystore/src/lib.rs#L46) with a key fingerprint and a link to a public key storage location.
 
