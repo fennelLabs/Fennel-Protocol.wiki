@@ -10,7 +10,7 @@ Extrinsics are available by navigating to [Polkadot.js](https://polkadot.js.org/
 
 The following represent the features outlined as the deliverables outlined for Milestone 2:
 
-## Key Creation
+## Keypair Creation
 Given key and location, the Key Announcement extrinsic will insert a Storage entry announcing the existence of a Key to the Issued Key's list of keys.
 
 ## Public Key Transmission
@@ -23,10 +23,13 @@ Public Key Retrieval is implemented as a storage handler around a StorageDoubleM
 The changes in this milestone include both a library used to integrate key management and encryption negotiation features into Rust-based applications through a new [fennel-lib](https://github.com/fennelLabs/fennel-lib) implementation, and a [Fennel Protocol pallet](https://github.com/fennelLabs/Fennel-Protocol/tree/main/pallets/keystore) used to announce both Diffie-Hellman public keys and RSA public keys to the network. In the next milestone, we'll complete a client/server pair targeting easy deployment with this library integrated.
 
 ### AES
-Fennel provides support in our integration libraries for AES encryption and the generation of AES keys. A light wrapper around the OpenSSL implementation of AES is used for both key generation and encryption/decryption. 
+Fennel provides support in our integration libraries for AES encryption and the generation of AES keys. A light wrapper around the OpenSSL implementation of AES is used for both key generation and encryption/decryption. An AES key will be generated based on the shared secret for each communication channel established and be used for encrypting the messages exchanged within it.
+
+- `aes_encrypt` encrypts the given plain text using the given AES Key and a randomly generated IV. It returns the cipher text appended to the randomly generated IV
+- `aes_decrypt` decrypts the given cipher text using the given AES Key and the appended random IV that was generated for it. It returns the original plain text
 
 ### RSA
-lorem ipsum.
+Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys. A light wrapper around the RSA 
 
 ### Diffie-Hellman
 lorem ipsum.
