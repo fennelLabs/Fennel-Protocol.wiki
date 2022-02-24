@@ -25,6 +25,10 @@ The changes in this milestone include both a library used to integrate key manag
 ### AES
 Fennel provides support in our integration libraries for AES encryption and the generation of AES keys. A light wrapper around the OpenSSL implementation of AES is used for both key generation and encryption/decryption. An AES key will be generated based on the shared secret for each communication channel established and be used for encrypting the messages exchanged within it.
 
+
+- `AESCipher::new` generates an AES cipher instance based on a randomly generated secret
+- `AESCipher::from_file` generates an AES cipher instance based on a secret stored in a file
+- `AESCipher::new_from_shared_secret` generates an AES cipher instance based on a given secret
 - `generate_keys` using a given secret, this method will return an AES encryption and decryption keys for the OpenSSL implementation
 - `aes_encrypt` encrypts the given plain text using the given AES Key and a randomly generated IV. It returns the cipher text appended to the randomly generated IV
 - `aes_decrypt` decrypts the given cipher text using the given AES Key and the appended random IV that was generated for it. It returns the original plain text
