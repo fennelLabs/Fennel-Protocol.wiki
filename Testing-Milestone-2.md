@@ -14,15 +14,16 @@ The following represent the features outlined as the deliverables outlined for M
 Given key and location, the Key Announcement extrinsic will insert a Storage entry announcing the existence of a Key to the Issued Key's list of keys.
 
 ## Public Key Transmission
+You can announce a new RSA public key to the network by calling the `issue_key` extrinsic [(source)](https://github.com/fennelLabs/Fennel-Protocol/blob/f5f1a87d1564543484f27b4819a7a196fe91994f/pallets/keystore/src/lib.rs#L46) with a key fingerprint and a link to a public key storage location.
 
 ## Public Key Retrieval
 Public Key Retrieval is implemented as a storage handler around a StorageDoubleMap, mapping accounts to key fingerprints to storage locations. You can find an example of a Rust function to call against this storage endpoint at https://github.com/fennelLabs/fennel-lib/blob/580eb02431774bde4814f0df508b1a6428b7b920/src/fennel/mod.rs#L153.
 
 ## Encrypted Communication Channel Negotiation
-The changes in this milestone include both a library used to integrate key management and encryption negotiation features into Rust-based applications through a new [fennel-lib](https://github.com/fennelLabs/fennel-lib) implementation, and a [Fennel Protocol pallet](https://github.com/fennelLabs/Fennel-Protocol/tree/main/pallets/keystore) used to announce both Diffie-Hellman public keys and RSA public keys to the network.
+The changes in this milestone include both a library used to integrate key management and encryption negotiation features into Rust-based applications through a new [fennel-lib](https://github.com/fennelLabs/fennel-lib) implementation, and a [Fennel Protocol pallet](https://github.com/fennelLabs/Fennel-Protocol/tree/main/pallets/keystore) used to announce both Diffie-Hellman public keys and RSA public keys to the network. In the next milestone, we'll complete a client/server pair targeting easy deployment with this library integrated.
 
 ### AES
-Fennel is providing support for AES encryption and the generation of AES keys. A light wrapper around openssl implementation of AES is used for both key generation and encryption/decryption. 
+Fennel provides support in our integration libraries for AES encryption and the generation of AES keys. A light wrapper around the OpenSSL implementation of AES is used for both key generation and encryption/decryption. 
 
 ### RSA
 lorem ipsum.
