@@ -21,7 +21,7 @@ Fennel provides support in our integration libraries for AES encryption and the 
 - `AESCipher::new_from_shared_secret` generates an AES cipher instance based on a given secret
 - `generate_keys` using a given secret, this method will return an AES encryption and decryption keys for the OpenSSL implementation
 - `aes_encrypt` encrypts the given plain text using the given AES Key and a randomly generated IV. It returns the cipher text appended to the randomly generated IV
-- `aes_decrypt` decrypts the given cipher text using the given AES Key and the appended random IV that was generated for it. It returns the original plain text
+- `aes_decrypt` decrypts the given cipher text using the given AES Key and the appended random IV that was generated for it, returning the original plain text
 
 ### RSA
 Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys. A light wrapper around the RSA 
