@@ -40,7 +40,11 @@ Public Key Retrieval is implemented as a storage handler around a StorageDoubleM
 The changes in this milestone include both a library used to integrate key management and encryption negotiation features into Rust-based applications through a new [fennel-lib](https://github.com/fennelLabs/fennel-lib) implementation, and a [Fennel Protocol pallet](https://github.com/fennelLabs/Fennel-Protocol/tree/main/pallets/keystore) used to announce both Diffie-Hellman public keys and RSA public keys to the network. In the next milestone, we'll complete a client/server pair targeting easy deployment with this library integrated.
 
 ### Diffie-Hellman
-lorem ipsum [(source)][3].
+Fennel utilizes the Diffie-Hellman (DH) algorithm for establishing secure communication channels. A light wrapper around the `x25519_dalek` crate provides the functions Fennel will use for the communication channel handshake between two accounts [(source)][3].
+
+- `get_session_secret` this function generates a secret for a user to be used for DH
+- `get_session_public_key` this function returns the public key derived from the given DH secret, which is exchanged with another user's public key for DH
+- `get_shared_secret` when a user receives another user's public key, they can combine it with their DH secret to create the DH shared secret
 
 
 [1]: https://github.com/fennelLabs/fennel-lib/blob/master/src/aes_tools/mod.rs (fennel-lib/aes)
