@@ -26,16 +26,16 @@ Fennel provides support in our integration libraries for AES encryption and the 
 ### RSA
 Fennel provides support in our integration libraries for RSA encryption and the generation of RSA keys [(source)][4].
 
-- `hash`
-- `generate_keypair`
-- `encrypt`
-- `decrypt`
-- `sign`
-- `verify`
-- `import_keypair_from_file`
-- `export_keypair_to_file`
-- `import_public_key_from_binary`
-- `export_public_key_to_binary`
+- `hash` hashes the input data using the Sha3_512 algorithm
+- `generate_keypair` generates an RSA public and private keypair using a given secret
+- `encrypt` encrypts the plaintext using a public RSA key
+- `decrypt` decrypts the ciphertext using the user's private RSA key
+- `sign` signs the input data with the user's private RSA key
+- `verify` checks that the signed data has been signed by the user's private key using the corresponding public key and the original input data
+- `import_keypair_from_file` loads an RSA keypair from local file
+- `export_keypair_to_file` saves an RSA keypair to a local file
+- `import_public_key_from_binary` loads an RSA keypair from binary data
+- `export_public_key_to_binary` saves an RSA keypair to binary data
 
 ## Public Key Transmission
 Having the capability to map public keys to accounts is critical to creating a secure, predictable, and reliable web-of-trust. By storing the public keys on-chain in connection with user accounts, blockchain level security is achieved for the connection between the public key and the account that claims it. It also ensures that when an account retires a public key, it occurs on-chain so that others are made aware it is no longer active.
